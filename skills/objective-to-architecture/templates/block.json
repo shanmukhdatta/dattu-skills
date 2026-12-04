@@ -1,0 +1,10 @@
+{
+  "schema_version": 2,
+  "objective": "OBJ-XX",
+  "attempt": 1,
+  "verdict": "BLOCK",
+  "reason": "REPLACE_WITH_ACTUAL_REASON",
+  "owner": "REPLACE_WITH_OWNER",
+  "next_action": "REPLACE_WITH_NEXT_ACTION",
+  "files": {}
+}

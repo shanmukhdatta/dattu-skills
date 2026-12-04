@@ -1,0 +1,10 @@
+{
+  "schema_version": 2,
+  "verdict": "REPLACE_WITH_PASS_OR_BLOCK",
+  "independent_reviewer": "REPLACE_WITH_ACTUAL_RUN_REF",
+  "revisions": {},
+  "blocked": {},
+  "global_blockers": [],
+  "coverage": {},
+  "files": {}
+}

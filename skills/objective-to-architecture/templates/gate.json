@@ -1,0 +1,14 @@
+{
+  "schema_version": 2,
+  "objective": "OBJ-XX",
+  "revision": 1,
+  "attempt": 1,
+  "verdict": "PASS",
+  "independent_reviewer": "REPLACE_WITH_ACTUAL_RUN_REF",
+  "authors": [],
+  "gates": {},
+  "files": {},
+  "sections": {},
+  "dependencies": {},
+  "preflight_facts": []
+}
